@@ -27,7 +27,7 @@
 
 [01 概率复核](projects/01/experiments/V294-baselines-v6.md)　四批动作比值越界 6.31%，按文献阈值整条剔除 0/256。第四步缺极值，未测逐词加权。
 
-[07 三种子复核](projects/07/experiments/F1-r171.md)　两组复核数与原表一致，16 份终态未找到，两臂有推理差分。
+[07 三种子复核](projects/07/experiments/F1-r171.md)　[六项计时](projects/07/experiments/F1-r177.md)已补齐，16 份终态仍未找到。
 
 [01 版本核验](projects/01/experiments/V303-inputs-v2.md)　七项输入摘要匹配，开发题序 384/384 可复原。
 

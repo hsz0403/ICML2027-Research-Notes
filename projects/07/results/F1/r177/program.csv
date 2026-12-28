@@ -1,0 +1,7 @@
+experiment_id,run_id,seed,mask,previous_program_s,elapsed_s,peak_mib,status
+07.F1.saved.full,c_full_saved_01,1702,full,405.0180318579078,405.0180318579078,60882.876953125,same
+07.F1.saved.uniform,c_full_uniform_01,1702,uniform,367.11801344156265,367.11801344156265,60878.0302734375,same
+07.F1.saved.full,c_full_saved_02,1703,full,missing,384.83107048273087,60870.06884765625,recovered
+07.F1.saved.uniform,c_full_uniform_02,1703,uniform,377.91,377.90794249624014,60869.5537109375,rounded
+07.F1.saved.full,c_full_saved_03,1704,full,373.00,372.9985503926873,60882.53466796875,rounded
+07.F1.saved.uniform,c_full_uniform_03,1704,uniform,373.39,373.3910605236888,60875.1396484375,rounded
