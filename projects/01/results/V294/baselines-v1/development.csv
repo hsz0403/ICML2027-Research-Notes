@@ -1,0 +1,7 @@
+arm,step,deployment,strict,boxed,last_numeral,stop,n,tokens,gained_vs_initial,lost_vs_initial
+base,0,1234,19,20,22,20,32,12237,not_applicable,not_applicable
+base,0,1222,18,21,19,20,32,11996,not_applicable,not_applicable
+A,5,1234,27,29,26,29,32,10571,11,3
+A,5,1222,28,30,27,30,32,10426,10,0
+B,5,1234,29,30,28,30,32,10583,12,2
+B,5,1222,26,30,24,30,32,10342,9,1
