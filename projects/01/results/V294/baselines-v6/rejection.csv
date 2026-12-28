@@ -1,0 +1,6 @@
+arm,step,responses,active,response_tokens,outside_tokens,max_abs_log_gap,lower_ratio_bound,threshold,rejected_min,rejected_max,active_rejected_min,active_rejected_max,diagnostic
+B,1,64,52,25738,2478,8.71796933923244,0.0001636191,0.0001,0,0,0,0,bounded
+B,2,64,32,18465,1230,8.949849501325911,0.0001297566,0.0001,0,0,0,0,bounded
+B,3,64,24,18462,898,7.459177815914256,0.0005761296,0.0001,0,0,0,0,bounded
+B,4,64,16,22802,missing,missing,missing,0.0001,0,64,0,16,missing
+B,5,64,8,19139,555,3.26914135016976,0.0380390753,0.0001,0,0,0,0,bounded

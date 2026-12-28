@@ -15,9 +15,7 @@
 
 [研究数据库、逐项索引与审计](RESEARCH_DATA_AUDIT.md) · [勘误](CORRECTIONS.md)
 
-**12 月 28 日 03:06 UTC 补录**　[01 两组五步训练的开发结果和逐步数据](projects/01/experiments/V294-baselines-v1.md)。在同一组 32 题上，完整部署 A、B 分别答对 27、29 题，共享部署分别答对 28、26 题。两组均用完整学习器，首要限制是格式改变和训练种子只有一个。
-
-**03:16 UTC 补录**　[01 共享学习器也完成五步](projects/01/experiments/V294-baselines-v2.md)。C 两种部署均对 27/32。相对 B 的变化分别为少 2 题、多 1 题，两个配对区间都跨零。
+**五步先导**　[32 题上 A、B 的结果](projects/01/experiments/V294-baselines-v1.md)和 [C 的结果](projects/01/experiments/V294-baselines-v2.md)。完整部署分别答对 27、29、27 题，共享部署为 28、26、27 题。两种部署的 B、C 差值区间均跨零。
 
 **03:28 UTC 复核**　[01 同题四格表](projects/01/experiments/V294-baselines-v3.md)显示 B、C 只有 4 和 5 道题正误相反。两组即使在这些题上完全单向变化，也不足以用这次精确双侧检验判断胜负。[审计](RESEARCH_DATA_AUDIT.md)补入恢复点、历史种子及命令缺口。
 
@@ -26,3 +24,5 @@
 **12 月 28 日补档**　[04 冻结实验的阶段、种子和六组计数](projects/04/experiments/P473-recovery-v2.md)。同一末操作换来源，岭回归的 737 对双错中有 717 对输出不同，双对仍为 0/768。原运行补录，无新增训练。
 
 [01 勘误](projects/01/experiments/V305-failure-v2.md)　旧 32 题和新 384 题分别用 200、217 槽，成绩不变。
+
+[01 概率复核](projects/01/experiments/V294-baselines-v6.md)　四批动作比值越界 6.31%，按文献阈值整条剔除 0/256。第四步缺极值，未测逐词加权。
