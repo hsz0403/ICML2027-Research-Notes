@@ -19,12 +19,14 @@
 
 [01 同题四格表](projects/01/experiments/V294-baselines-v3.md)　B、C 正误不同仅 4 和 5 题，无法判定胜负。
 
-**12 月 28 日补档**　[02 原生参照与逐例四格](projects/02/experiments/E098-recovery-v1.md)。记录首次失败、首例恢复和只补三例的经过。更换最终读取后，B 例两个候选词排序恢复，但原生首选全表只排第 430。无新训练。
+[02 原生参照](projects/02/experiments/E098-recovery-v1.md)　B 例两词排序恢复，原生首选仅排第 430。
 
-**12 月 28 日补档**　[04 冻结实验的阶段、种子和六组计数](projects/04/experiments/P473-recovery-v2.md)。同一末操作换来源，岭回归的 737 对双错中有 717 对输出不同，双对仍为 0/768。原运行补录，无新增训练。
+[04 冻结实验六组计数](projects/04/experiments/P473-recovery-v2.md)。同一末操作换来源，岭回归的 737 对双错中有 717 对输出不同，双对仍为 0/768。原运行补录，无新增训练。
 
 [01 勘误](projects/01/experiments/V305-failure-v2.md)　旧 32 题和新 384 题分别用 200、217 槽，成绩不变。
 
 [01 概率复核](projects/01/experiments/V294-baselines-v6.md)　四批动作比值越界 6.31%，按文献阈值整条剔除 0/256。第四步缺极值，未测逐词加权。
 
 [07 三种子复核](projects/07/experiments/F1-r171.md)　两组复核数与原表一致，16 份终态未找到，仅两臂另有推理差分。
+
+[01 版本核验](projects/01/experiments/V303-inputs-v2.md)　七项输入摘要匹配，开发题序 384/384 可复原。
