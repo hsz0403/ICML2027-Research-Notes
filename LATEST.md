@@ -16,3 +16,5 @@
 [研究数据库、逐项索引与审计](RESEARCH_DATA_AUDIT.md) · [勘误](CORRECTIONS.md)
 
 **12 月 28 日 03:06 UTC 补录**　[01 两组五步训练的开发结果和逐步数据](projects/01/experiments/V294-baselines-v1.md)。在同一组 32 题上，完整部署 A、B 分别答对 27、29 题，共享部署分别答对 28、26 题。两组均用完整学习器，首要限制是格式改变和训练种子只有一个。
+
+**03:16 UTC 补录**　[01 共享学习器也完成五步](projects/01/experiments/V294-baselines-v2.md)。C 两种部署均对 27/32。相对 B 的变化分别为少 2 题、多 1 题，两个配对区间都跨零。
