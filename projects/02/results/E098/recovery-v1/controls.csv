@@ -1,0 +1,10 @@
+case,check,cell,bitwise,changed_words,js,ref,other,ref_margin,other_margin,ref_advantage,other_advantage,ref_rank_of_other,other_rank_of_ref,kl_ref_other,maxabs,perturbation_range,top_equal
+A,old_H_vs_SS,SS,True,0,0.0,57,57,0.625,0.625,0.0,0.0,1,1,0.0,0.0,0.0,True
+A,native_Full_vs_FF,FF,False,43640,0.00016629993568714795,7334,7334,0.625,0.5625,0.0,0.0,1,1,0.000664879745384133,0.21875,0.4375,True
+A,previous_strict_vs_FF,FF,True,0,0.0,7334,7334,0.5625,0.5625,0.0,0.0,1,1,0.0,0.0,0.0,True
+B,old_H_vs_SS,SS,True,0,3.5792224696425245e-17,504,504,0.25,0.25,0.0,0.0,1,1,0.0,0.0,0.0,True
+B,native_Full_vs_FF,FF,False,40735,0.00019223354174540135,33,33,0.4375,0.5,0.0,0.0,1,1,0.0007677163114752378,0.15625,0.3125,True
+C,old_H_vs_SS,SS,True,0,0.0,198,198,0.9375,0.9375,0.0,0.0,1,1,0.0,0.0,0.0,True
+C,native_Full_vs_FF,FF,False,40886,0.0004931674163701823,29975,29975,0.5,0.375,0.0,0.0,1,1,0.001976487231005644,0.20703125,0.36328125,True
+D,old_H_vs_SS,SS,True,0,0.0,57,57,1.25,1.25,0.0,0.0,1,1,0.0,0.0,0.0,True
+D,native_Full_vs_FF,FF,False,42898,0.0005377538279399748,45339,45339,0.25,0.125,0.0,0.0,1,1,0.002137973789737584,0.28125,0.4765625,True

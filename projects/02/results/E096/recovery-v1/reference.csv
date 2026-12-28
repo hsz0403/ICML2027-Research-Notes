@@ -1,0 +1,5 @@
+case,full_source,H_first,Full_first,H_length,Full_length,H_stopped,Full_stopped,H_newlines,Full_newlines,H_EM,Full_EM,H_F1,Full_F1,KL_H_to_Full
+A,E096a,57,7334,16,5,0,1,1,1,False,False,0.0,0.5,3.657731214252053
+B,E096b,504,33,16,6,0,1,1,1,False,False,0.0,0.0,2.0766783558513517
+C,E096b,198,29975,16,6,0,1,16,1,False,True,0.0,1.0,6.976048642885239
+D,E096b,57,45339,16,6,0,1,0,1,False,False,0.0,0.0,3.0757509126652307
