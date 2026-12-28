@@ -1,0 +1,12 @@
+split,method,queries,unique_receiver,effective_slots
+dev,ridge,1536,1536,384
+dev,shuffle,1536,1536,384
+dev,mean,1536,16,1
+dev,hard,1536,384,24
+dev,soft,1536,1536,384
+dev,projection,1536,384,24
+fit,ridge,2560,2560,640
+fit,shuffle,2560,2560,640
+fit,mean,2560,16,1
+fit,hard,2560,640,40
+fit,soft,2560,2560,640

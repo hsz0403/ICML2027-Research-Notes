@@ -1,0 +1,7 @@
+id,phase,start_utc,end_utc,time_source,status,cpu_s,gpu_inner_s,gpu_guard_s
+P472,panel,2026-12-28T01:23:16+00:00,2026-12-28T01:23:19+00:00,metadata,failed,2.791810776,0,not_applicable
+P472r,retry,2026-12-28T01:23:32+00:00,2026-12-28T01:23:35+00:00,metadata,finished,2.825174442,0,not_applicable
+P472t,preflight,2026-12-28T01:27:43+00:00,2026-12-28T01:27:45+00:00,wrapper_bounds,passed,1.661,0,not_applicable
+P473,frozen,2026-12-28T01:28:12+00:00,2026-12-28T01:28:49+00:00,metadata,finished,15.972229966,37.294893741607666,38.269309282302856
+P474,score,2026-12-28T01:28:56+00:00,2026-12-28T01:29:01+00:00,metadata,finished,4.817602614,0,not_applicable
+P475,audit,2026-12-28T01:29:07+00:00,2026-12-28T01:29:09+00:00,metadata,finished,1.742299399,0,not_applicable

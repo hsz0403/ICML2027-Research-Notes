@@ -1,0 +1,5 @@
+metric,vs,value,gap,min_gap,min_drop,max_gap,passed
+swap,mean,0.0,0.0,0.0,5397,0.0,0
+swap,shuffle,0.0,0.0,0.0,5397,0.0,0
+cross,mean,0.0,0.0,0.0,5397,0.0,0
+cross,shuffle,0.0,-0.00043402777777777775,-0.00045289855072463763,5397,0.0,0
