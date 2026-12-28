@@ -1,0 +1,4 @@
+source_line,comparison,n_groups,grouped_TV_pct,TV_upper_pct,change_lower_pct
+438,精确重建 T 和只换读法 Switch,196605,.83597,60.07656,1.24176
+439,T 和合批 M,196605,.92780,60.30635,1.19909
+440,Switch 和 M,196605,1.07342,60.45003,1.51116
