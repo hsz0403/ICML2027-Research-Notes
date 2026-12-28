@@ -15,9 +15,9 @@
 
 [研究数据库、逐项索引与审计](RESEARCH_DATA_AUDIT.md) · [勘误](CORRECTIONS.md)
 
-**五步先导**　[32 题上 A、B 的结果](projects/01/experiments/V294-baselines-v1.md)和 [C 的结果](projects/01/experiments/V294-baselines-v2.md)。完整部署分别答对 27、29、27 题，共享部署为 28、26、27 题。两种部署的 B、C 差值区间均跨零。
+[01 先导 A、B](projects/01/experiments/V294-baselines-v1.md) · [C](projects/01/experiments/V294-baselines-v2.md)
 
-[01 同题四格表](projects/01/experiments/V294-baselines-v3.md)　B、C 正误不同仅 4 和 5 题，无法判定胜负。
+[01 同题四格表](projects/01/experiments/V294-baselines-v3.md)　B、C 分歧仅 4 和 5 题，未分胜负。
 
 [02 原生参照](projects/02/experiments/E098-recovery-v1.md)　B 例两词排序恢复，原生首选仅排第 430。
 
@@ -27,6 +27,8 @@
 
 [01 概率复核](projects/01/experiments/V294-baselines-v6.md)　四批动作比值越界 6.31%，按文献阈值整条剔除 0/256。第四步缺极值，未测逐词加权。
 
-[07 三种子复核](projects/07/experiments/F1-r171.md)　两组复核数与原表一致，16 份终态未找到，仅两臂另有推理差分。
+[07 三种子复核](projects/07/experiments/F1-r171.md)　两组复核数与原表一致，16 份终态未找到，两臂有推理差分。
 
 [01 版本核验](projects/01/experiments/V303-inputs-v2.md)　七项输入摘要匹配，开发题序 384/384 可复原。
+
+[01 梯度核验](projects/01/experiments/V294-baselines-v7.md)　同布局逐词与并行相对误差均低于 0.0000046，仅一条短段。

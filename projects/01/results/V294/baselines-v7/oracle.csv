@@ -1,0 +1,3 @@
+experiment_id,run_id,batch,rollout,replay,responses_checked,target_min,target_max,relative_gradient_l2,max_abs_selected_logp,max_abs_vs_sample_logp_first_two,gradient_limit,selected_limit,first_two_limit,threshold_check
+V294,V294-Run-A,A1,1234,1234,1,3,5,4.559392952987338e-06,3.337860107421875e-06,8.601806506192133e-06,0.005,0.005,0.01,pass
+V294,V294-Run-A,A1,1234,1222,1,3,5,4.573502809070984e-06,7.152557373046875e-06,8.601806506192133e-06,0.005,0.005,0.01,pass
