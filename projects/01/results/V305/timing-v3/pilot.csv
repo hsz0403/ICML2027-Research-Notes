@@ -1,0 +1,4 @@
+experiment_id,recorded_scope,device_seconds,launcher_and_children_cpu_s,optimizer_steps,new_gpu_hours_for_audit
+V294,training_and_evaluation,1967.089653968811,1418.1792081529998,15,0
+V303,frozen_only,2455.4567991048098,2225.55819736,0,0
+V305,stop_before_training,173.98653062433004,16.901276995,0,0
