@@ -1,0 +1,8 @@
+experiment_id,run_alias,phase,utc,observation,stage_status,new_training_steps,run_gpu_s
+V303,archive-V303-D384,logging_check,2026-12-28T03:31:19Z,serialization_fault_repaired_before_execution,corrected,0,not_applicable
+V303,archive-V303-D384,frozen,2026-12-28T04:16:13Z,3072_development_responses,frozen_only,0,2455.4567991048098
+V305,archive-V305-recovery,device,2026-12-28T04:21:28Z,device_verified,started,0,not_applicable
+V305,archive-V305-recovery,import,2026-12-28T04:21:53Z,frozen_reference_only,verified,0,not_applicable
+V305,archive-V305-recovery,model,2026-12-28T04:21:55Z,B5_model_269_entries,model_loaded,0,not_applicable
+V305,archive-V305-recovery,termination,2026-12-28T04:24:18Z,storage_guard_before_training,stopped,0,173.98653062433004
+V305,archive-V305-recovery,inventory,2026-12-28T04:25:10Z,15_of_15_predecessor_checkpoints,preserved,0,not_applicable
