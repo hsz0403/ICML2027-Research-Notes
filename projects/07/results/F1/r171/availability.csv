@@ -1,0 +1,7 @@
+experiment_id,run_id,seed,history,mask,steps_per_arm,eval_n,math_content,if_content,math_strict,if_strict,fp32_files_located,expected_fp32,bf16_delta_files,original_program_s
+07.F1.saved.full,c_full_saved_01,1702,saved,full,20,192,86,98,68,97,0,2,2,405.0180318579078
+07.F1.saved.uniform,c_full_uniform_01,1702,saved,uniform,20,192,93,85,84,81,0,2,0,367.11801344156265
+07.F1.saved.full,c_full_saved_02,1703,saved,full,20,192,89,87,76,73,0,2,0,missing
+07.F1.saved.full,c_full_saved_03,1704,saved,full,20,192,85,79,62,66,0,2,0,373.00
+07.F1.saved.uniform,c_full_uniform_02,1703,saved,uniform,20,192,92,86,76,74,0,2,0,377.91
+07.F1.saved.uniform,c_full_uniform_03,1704,saved,uniform,20,192,93,82,74,66,0,2,0,373.39
