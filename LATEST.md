@@ -2,22 +2,20 @@
 
 [总览](README.md) · [历史记录，保留至 2026-12-28 02:11 UTC](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-2026-12-28 UTC 开发记录。[01 三次运行共计 1.2768 卡时](projects/01/experiments/V305-timing-v3.md)。
+2026-12-29 12:06 UTC 核验。[01 二十步实验与五份数表](projects/01/experiments/V306-endpoint-v1.md)。
 
 |方向|已有证据|还不能推出什么|
 |---|---|---|
-|[01 共享 KV 和强化学习](projects/01/experiments/V303-frozen-v1.md)|共享采样，训练五步。384 道开发题上，完整学习器与共享学习器在共享部署答对 334 和 315 题，完整部署答对 350 和 334 题。|只在首批共用轨迹。一个训练种子，两种部署下的组间差接近，不能断定匹配更差。|
+|[01 共享 KV 和强化学习](projects/01/experiments/V306-endpoint-v1.md)|20 步后共享部署 A/B/C 答对 326/337/328，完整部署 353/358/359，均为 384 题。B 回答缓存减半，采样和更新共计 316.95 词元/秒，A 为 321.03。|C−B 在共享部署差 −2.34 点，配对区间 [−5.47, +0.78]。单条训练流不能判等效，固定批量下未见加速。|
 |[02 更新误差](projects/02/experiments/E299-E301-v1.md)|两次修正相对串行节省 81.80%，三例位移误差仍有 46–66%，通过 0/3。|比直接并行多花 41.94%。未测实际训练加速。|
 |[04 组合推理](projects/04/README.md)|冻结单轮模型时，首选词与软词表传递都答对 1536/1536。仅靠已知 40 个身份拟合的连续映射，在另外 24 个身份上仅答对 31/1536。|这限制了当前映射。不能直接推断模型缺少中间信息，也不能把没有运行的条件算成失败。|
 |[07 多教师蒸馏](projects/07/experiments/G1-dev-r168.md)|补齐九任务转移表。加接手后，保住旧题多排对 8/52 对，新增答对只多 0.5/50 对。|保留排序只比教师历史多 1.5 对。四选一少答对 79 题次。|
 
-[01 早期控制](projects/01/README.md) · [02 回滚计时](projects/02/README.md)
 
 [研究数据库、逐项索引与审计](RESEARCH_DATA_AUDIT.md) · [勘误](CORRECTIONS.md)
 
 [01 先导 A、B](projects/01/experiments/V294-baselines-v1.md) · [C](projects/01/experiments/V294-baselines-v2.md)
 
-[01 同题四格表](projects/01/experiments/V294-baselines-v3.md)　B、C 分歧仅 4 和 5 题，未分胜负。
 
 [02 原生参照](projects/02/experiments/E098-recovery-v1.md)　B 例两词排序恢复，原生首选仅排第 430。
 
