@@ -2,7 +2,7 @@
 
 [总览](README.md) · [历史记录，保留至 2026-12-28 02:11 UTC](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-2026-12-29 15:15 UTC 核验。[01 合批与共享成本](projects/01/experiments/V313-cost-v1.md) · [换题复核](projects/01/experiments/V311-frozen-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
+2026-12-29 16:18 UTC 核验。[01 合批与共享成本](projects/01/experiments/V313-cost-v1.md) · [换题复核](projects/01/experiments/V311-frozen-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
 
 |方向|已有证据|还不能推出什么|
 |---|---|---|
@@ -29,4 +29,4 @@
 
 [01 版本核验](projects/01/experiments/V303-inputs-v2.md)　七项输入摘要匹配，开发题序 384/384 可复原。
 
-[01 梯度核验](projects/01/experiments/V294-baselines-v7.md)　同布局逐词与并行相对误差均低于 0.0000046，仅一条短段。
+[01 旧档补表](projects/01/experiments/early-updates-v1.md)　2222 单步概率校正没有复原位移。V292 主试验中断。
