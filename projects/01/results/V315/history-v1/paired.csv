@@ -1,0 +1,4 @@
+source,destination,pp,low,high,positive,negative,tied,identical,different,earliest,median,n00,n01,n10,n11,from_zero,from_four,to_zero,to_four,both_mixed,source_mixed,destination_mixed
+S,Q,2.9166666666666665,1.5104166666666667,4.375,60,25,395,122,1798,2,35.0,95,96,40,1689,2,17,1,47,31,79,50
+F,Q,0.15625,-0.15625,0.46875,6,3,471,1784,136,8,138.5,132,6,3,1779,0,2,0,3,48,51,50
+F,S,-2.7604166666666665,-4.21875,-1.3541666666666667,26,59,395,121,1799,2,35.0,95,43,96,1686,1,46,2,17,32,51,79
