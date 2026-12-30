@@ -2,11 +2,11 @@
 
 [总览](README.md) · [历史记录，保留至 2026-12-28 02:11 UTC](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-2026-12-29 17:02 UTC 核验。[01 同字节对照](projects/01/experiments/V315-history-v1.md) · [合批成本](projects/01/experiments/V313-cost-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
+2026-12-30 02:13 UTC 核验。[01 同字节对照](projects/01/experiments/V315-history-v1.md) · [合批成本](projects/01/experiments/V313-cost-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
 
 |方向|已有证据|还不能推出什么|
 |---|---|---|
-|[01 共享 KV 和强化学习](projects/01/experiments/V315-history-v1.md)|冻结同一权重，回答历史均为 24 GiB。四轮低精度比两轮共享多答对 56/1920，按题配对差 +2.92 点。|同步耗时多 52%。仅通过质量标准，不能推断训练收益。|
+|[01 长推理冻结对照](projects/01/experiments/V316-long-v1.md)|16 题完整、共享、末轮分别答对 9、8、0 题。三次分出胜负，输方均触顶。|共享峰值少 24 GiB，总时间多约 90 秒。区间跨零，未测训练收益。|
 |[02 更新误差](projects/02/experiments/E299-E301-v1.md)|两次修正相对串行节省 81.80%，三例位移误差仍有 46–66%，通过 0/3。|比直接并行多花 41.94%。未测实际训练加速。|
 |[04 组合推理](projects/04/README.md)|冻结单轮模型时，首选词与软词表传递都答对 1536/1536。仅靠已知 40 个身份拟合的连续映射，在另外 24 个身份上仅答对 31/1536。|这限制了当前映射。不能直接推断模型缺少中间信息，也不能把没有运行的条件算成失败。|
 |[07 多教师蒸馏](projects/07/experiments/G1-dev-r168.md)|补齐九任务转移表。加接手后，保住旧题多排对 8/52 对，新增答对只多 0.5/50 对。|保留排序只比教师历史多 1.5 对。四选一少答对 79 题次。|
