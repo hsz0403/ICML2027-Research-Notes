@@ -1,0 +1,16 @@
+experiment_id,run_id,analysis_id,arm,scope,n,delta_occupied,delta_post,delta_stop,delta_tokens,delta_correct,earlier,later
+V321,V321-Run,V321-Run.A0326.v1,F0,all,16,-27319,4522,4,-22793,3,12,3
+V321,V321-Run,V321-Run.A0326.v1,F0,s0_cap,7,-17790,4645,5,-13140,4,6,0
+V321,V321-Run,V321-Run.A0326.v1,F0,s0_correct,9,-9529,-123,-1,-9653,-1,6,3
+V321,V321-Run,V321-Run.A0326.v1,S0,all,16,0,0,0,0,0,0,0
+V321,V321-Run,V321-Run.A0326.v1,S0,s0_cap,7,0,0,0,0,0,0,0
+V321,V321-Run,V321-Run.A0326.v1,S0,s0_correct,9,0,0,0,0,0,0,0
+V321,V321-Run,V321-Run.A0326.v1,E,all,16,-22664,3382,4,-19278,4,10,4
+V321,V321-Run,V321-Run.A0326.v1,E,s0_cap,7,-15324,3060,4,-12260,4,5,0
+V321,V321-Run,V321-Run.A0326.v1,E,s0_correct,9,-7340,322,0,-7018,0,5,4
+V321,V321-Run,V321-Run.A0326.v1,O,all,16,-15622,3279,3,-12340,2,10,4
+V321,V321-Run,V321-Run.A0326.v1,O,s0_cap,7,-10566,3104,3,-7459,2,5,0
+V321,V321-Run,V321-Run.A0326.v1,O,s0_correct,9,-5056,175,0,-4881,0,5,4
+V321,V321-Run,V321-Run.A0326.v1,H,all,16,-23528,5398,4,-18126,4,10,4
+V321,V321-Run,V321-Run.A0326.v1,H,s0_cap,7,-20532,3763,4,-16765,4,5,0
+V321,V321-Run,V321-Run.A0326.v1,H,s0_correct,9,-2996,1635,0,-1361,0,5,4

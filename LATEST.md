@@ -2,7 +2,9 @@
 
 [总览](README.md) · [历史记录，保留至 2026-12-28 02:11 UTC](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-2026-12-30 02:13 UTC 核验。[01 同字节对照](projects/01/experiments/V315-history-v1.md) · [合批成本](projects/01/experiments/V313-cost-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
+2026-12-30　[01 · V321 八步适配](projects/01/experiments/V321-eight-steps-v1.md)　共享答对 9/16，学生软蒸馏与硬标签均为 13/16。单训练流，不能断定能力恢复。
+
+[01 同字节对照](projects/01/experiments/V315-history-v1.md) · [合批成本](projects/01/experiments/V313-cost-v1.md) · [二十步](projects/01/experiments/V306-endpoint-v1.md)。
 
 |方向|已有证据|还不能推出什么|
 |---|---|---|

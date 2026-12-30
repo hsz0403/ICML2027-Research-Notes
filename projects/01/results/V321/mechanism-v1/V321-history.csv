@@ -1,0 +1,9 @@
+experiment_id,run_id,analysis_id,event,version,status,detail
+V321,V321-Run,V321-Run.A0326.v1,admission,initial,protected_stop,缺设备分配变量，创建运行前退出，无新增作业
+V321,V321-Run,V321-Run.A0326.v1,trainable_parameters,draft,superseded,退出门参数重复扣减 2049
+V321,V321-Run,V321-Run.A0326.v1,trainable_parameters,executed,verified,执行版 267 张量，1434650624 个可训练参数
+V321,V321-Run,V321-Run.A0326.v1,export,0322-before,field_missing,36 条生成事件均存 cell 而无 code
+V321,V321-Run,V321-Run.A0326.v1,export,0322-after,corrected,只在另版导出中恢复布局，原评分和输出不变
+V321,V321-Run,V321-Run.A0326.v1,positions,0326-a,failed,系统分词器读入失败
+V321,V321-Run,V321-Run.A0326.v1,positions,0326-b,failed,独立数字正则捕获组计数预期错误
+V321,V321-Run,V321-Run.A0326.v1,positions,0326-final,verified,原依赖与原规则，80 行全部核对，零新增卡秒
