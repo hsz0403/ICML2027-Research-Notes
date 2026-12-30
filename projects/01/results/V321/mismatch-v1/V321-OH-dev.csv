@@ -1,0 +1,17 @@
+experiment_id,run_id,analysis_id,row,O_strict,O_closed,O_ended,O_at_limit,O_tokens,O_phase,H_strict,H_closed,H_ended,H_at_limit,H_tokens,H_phase
+V321,V321-Run,V321-Run.A0328.v1,0,1,1,1,0,4745,correct,1,1,1,0,4668,correct
+V321,V321-Run,V321-Run.A0328.v1,1,0,1,0,1,8192,post_incomplete,1,1,1,0,3958,correct
+V321,V321-Run,V321-Run.A0328.v1,2,1,1,1,0,6258,correct,1,1,1,0,4580,correct
+V321,V321-Run,V321-Run.A0328.v1,3,0,1,1,0,7788,format_error,0,0,0,1,8192,no_think_end
+V321,V321-Run,V321-Run.A0328.v1,4,1,1,1,0,4434,correct,1,1,1,0,4333,correct
+V321,V321-Run,V321-Run.A0328.v1,5,0,0,0,1,8192,no_think_end,0,0,0,1,8192,no_think_end
+V321,V321-Run,V321-Run.A0328.v1,6,1,1,1,0,5144,correct,1,1,1,0,5499,correct
+V321,V321-Run,V321-Run.A0328.v1,7,1,1,1,0,6137,correct,1,1,1,0,6850,correct
+V321,V321-Run,V321-Run.A0328.v1,8,1,1,1,0,5007,correct,1,1,1,0,7052,correct
+V321,V321-Run,V321-Run.A0328.v1,9,1,1,1,0,3882,correct,1,1,1,0,4932,correct
+V321,V321-Run,V321-Run.A0328.v1,10,1,1,1,0,2203,correct,1,1,1,0,3226,correct
+V321,V321-Run,V321-Run.A0328.v1,11,0,1,0,1,8192,post_incomplete,0,1,0,1,8192,post_incomplete
+V321,V321-Run,V321-Run.A0328.v1,12,1,1,1,0,2638,correct,1,1,1,0,2828,correct
+V321,V321-Run,V321-Run.A0328.v1,13,1,1,1,0,3448,correct,1,1,1,0,2541,correct
+V321,V321-Run,V321-Run.A0328.v1,14,0,0,0,1,8192,no_think_end,1,1,1,0,5709,correct
+V321,V321-Run,V321-Run.A0328.v1,15,1,1,1,0,5881,correct,1,1,1,0,3795,correct

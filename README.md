@@ -38,3 +38,5 @@
 **[01 · V321 八步适配](projects/01/experiments/V321-eight-steps-v1.md)**　16 道开发题上，原始完整和共享分别答对 12、9 题。三组八步训练后分别答对 13、11、13 题。附五组逐题位置、配对检验、失败记录和 22 张表。
 
 [01 · V321 训练监督与四道分歧题](projects/01/experiments/V321-supervision-v1.md)　短训练中到底见过多少次结束思考和答案框？含原位置、监督占比、早期分歧与对照分组。
+
+[01 · 双向救回与交互](projects/01/experiments/V306-V311-selection-v1.md) · [同前缀训练与得分](projects/01/experiments/V321-objectives-v1.md)　V311 统一选题后两组只差一题。V321 软目标在 28 条轨迹上 KL 全部更低，开发得分未领先。含逐题、逐步配对和反例。

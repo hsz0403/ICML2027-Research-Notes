@@ -1,0 +1,7 @@
+experiment_id,run_id,analysis_id,step,selected_by,compared_arm,n,both_wrong,shared_only,full_only,both_correct,shared_correct,full_correct
+V311,V311-Run,V311-Run.A0328.v1,20,A,B,60,9,0,17,34,34,51
+V311,V311-Run,V311-Run.A0328.v1,20,A,C,60,8,2,17,33,35,50
+V311,V311-Run,V311-Run.A0328.v1,20,B,A,60,10,4,17,29,33,46
+V311,V311-Run,V311-Run.A0328.v1,20,B,C,60,8,5,15,32,37,47
+V311,V311-Run,V311-Run.A0328.v1,20,C,A,62,15,4,17,26,30,43
+V311,V311-Run,V311-Run.A0328.v1,20,C,B,62,15,3,15,29,32,44

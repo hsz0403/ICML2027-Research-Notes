@@ -1,0 +1,4 @@
+experiment_id,run_id,analysis_id,step,subset,n,B_S_correct,C_S_correct,C_S_only,B_S_only,paired_exact,delta_S,delta_F,D,D_pp
+V311,V311-Run,V311-Run.A0328.v1,20,all,1024,914,918,46,42,0.7493290032022806,4,-1,5,0.48828125
+V311,V311-Run,V311-Run.A0328.v1,20,A_full_only,60,34,35,11,10,1,1,-1,2,3.3333333333333335
+V311,V311-Run,V311-Run.A0328.v1,20,A_other,964,880,883,35,32,0.807194691367025,3,0,3,0.3112033195020747
