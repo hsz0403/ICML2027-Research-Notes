@@ -1,0 +1,21 @@
+experiment_id,run_id,analysis_id,group,arm,n,closed,natural_stop,strict,cap,tokens,delta_tokens,gained,forgot,strict_rows
+V321,V321-Run,V321-Run.A0327.v1,full_only,F0,4,4,4,4,0,21915,-10853,4,0,3 13 14 15
+V321,V321-Run,V321-Run.A0327.v1,full_only,S0,4,0,0,0,4,32768,0,0,0,
+V321,V321-Run,V321-Run.A0327.v1,full_only,E,4,3,2,2,2,25342,-7426,2,0,14 15
+V321,V321-Run,V321-Run.A0327.v1,full_only,O,4,3,3,2,1,25309,-7459,2,0,13 15
+V321,V321-Run,V321-Run.A0327.v1,full_only,H,4,3,3,3,1,20237,-12531,3,0,13 14 15
+V321,V321-Run,V321-Run.A0327.v1,both_missed,F0,3,2,1,0,2,22289,-2287,0,0,
+V321,V321-Run,V321-Run.A0327.v1,both_missed,S0,3,0,0,0,3,24576,0,0,0,
+V321,V321-Run,V321-Run.A0327.v1,both_missed,E,3,2,2,2,1,19742,-4834,2,0,1 11
+V321,V321-Run,V321-Run.A0327.v1,both_missed,O,3,2,0,0,3,24576,0,0,0,
+V321,V321-Run,V321-Run.A0327.v1,both_missed,H,3,2,1,1,2,20342,-4234,1,0,1
+V321,V321-Run,V321-Run.A0327.v1,shared_only,F0,1,1,0,0,1,8192,2170,0,1,
+V321,V321-Run,V321-Run.A0327.v1,shared_only,S0,1,1,1,1,0,6022,0,0,0,9
+V321,V321-Run,V321-Run.A0327.v1,shared_only,E,1,1,1,1,0,5953,-69,0,0,9
+V321,V321-Run,V321-Run.A0327.v1,shared_only,O,1,1,1,1,0,3882,-2140,0,0,9
+V321,V321-Run,V321-Run.A0327.v1,shared_only,H,1,1,1,1,0,4932,-1090,0,0,9
+V321,V321-Run,V321-Run.A0327.v1,both_correct,F0,8,8,8,8,0,27484,-11823,0,0,0 2 4 6 7 8 10 12
+V321,V321-Run,V321-Run.A0327.v1,both_correct,S0,8,8,8,8,0,39307,0,0,0,0 2 4 6 7 8 10 12
+V321,V321-Run,V321-Run.A0327.v1,both_correct,E,8,8,8,8,0,32358,-6949,0,0,0 2 4 6 7 8 10 12
+V321,V321-Run,V321-Run.A0327.v1,both_correct,O,8,8,8,8,0,36566,-2741,0,0,0 2 4 6 7 8 10 12
+V321,V321-Run,V321-Run.A0327.v1,both_correct,H,8,8,8,8,0,39036,-271,0,0,0 2 4 6 7 8 10 12
