@@ -110,3 +110,6 @@
 
 
 [01 评估第五批](projects/01/experiments/V340-R-progress-v1.md)与[04 两项接口检查](projects/04/experiments/P485-wiring-v1.md)同批收录。P485 和 P486 索引按登记时间，不以登记时间代替实际用时。
+
+
+[2027-01-01 · 01 完成半数换流批次，07 开发首臂技术验收](PROGRESS_20270101_V340_G1DEV.md)。保留同一运行的中间事件。不含新的准确率读数。
