@@ -1,0 +1,13 @@
+arm,fold,strict_of_640,cross_of_960,swap_of_320
+low,0,20,2,0
+matched,0,376,564,113
+prototype,0,356,534,98
+low,1,21,4,0
+matched,1,340,510,87
+prototype,1,360,540,95
+low,2,19,0,0
+matched,2,396,594,121
+prototype,2,464,696,172
+low,3,17,0,0
+matched,3,400,600,121
+prototype,3,448,672,152

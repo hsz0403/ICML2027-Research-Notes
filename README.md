@@ -44,3 +44,8 @@
 **[2027-01-01 · 01 新旧结果对比](projects/01/experiments/V331A-vs-V321-v1.md)** · [96 题完整报告](projects/01/experiments/V331A-D96-v1.md) · [13 张数据表](projects/01/results/V331A/README.md)　同一份八步微调权重在旧 16 题上净增 4 题，在新 96 题上转对 15 题、转错 14 题。
 
 **[2027-01-01 · 07、04、02 独立研究讨论材料](DISCUSSION_20270101_07_04_02.md)**　[07 九种选师结果](projects/07/experiments/G1-dev-routing-v1.md) · [04 跨身份传递](projects/04/experiments/P473-state-reuse-v1.md) · [02 恢复代价与更新方向](projects/02/experiments/E104-E301-tradeoffs-v1.md)。新增六张复算表，保留原实验、反例和开放问题。
+
+
+## 2027-01-01 · 第二批四项目增量
+
+[研究增量与各表](UPDATE_20270101_01_07_04_02.md)　01 校准失败、07 独立确认技术核验和开发计费、04 同系数冻结对照及其失败更正、02 合成优化器检查。旧版本保留。
