@@ -1,0 +1,12 @@
+split,method,states,strict_hits,within_state_correct_pairs,states_0,states_1,states_2,states_3,states_4,expected_pairs_conditional_uniform,prob_no_pair_conditional_uniform
+dev,ridge,384,31,0,353,31,0,0,0,0.9087947883,0.3907932761
+dev,shuffle,384,26,1,359,24,1,0,0,0.6351791531,0.5204991482
+dev,mean,384,24,0,360,24,0,0,0,0.5394136808,0.5750681919
+dev,hard,384,1536,2304,0,0,0,0,384,2304.0,0
+dev,soft,384,1536,2304,0,0,0,0,384,2304.0,0
+dev,projection,384,16,0,368,16,0,0,0,0.2345276873,0.7878855828
+fit,ridge,640,2560,3840,0,0,0,0,640,3840.0,0
+fit,shuffle,640,0,0,640,0,0,0,0,0.0,1.0
+fit,mean,640,20,0,620,20,0,0,0,0.2227432591,0.7980939318
+fit,hard,640,2560,3840,0,0,0,0,640,3840.0,0
+fit,soft,640,2560,3840,0,0,0,0,640,3840.0,0

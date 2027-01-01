@@ -42,3 +42,5 @@
 [01 · 双向救回与交互](projects/01/experiments/V306-V311-selection-v1.md) · [同前缀训练与得分](projects/01/experiments/V321-objectives-v1.md)　V311 统一选题后两组只差一题。V321 软目标在 28 条轨迹上 KL 全部更低，开发得分未领先。含逐题、逐步配对和反例。
 
 **[2027-01-01 · 01 新旧结果对比](projects/01/experiments/V331A-vs-V321-v1.md)** · [96 题完整报告](projects/01/experiments/V331A-D96-v1.md) · [13 张数据表](projects/01/results/V331A/README.md)　同一份八步微调权重在旧 16 题上净增 4 题，在新 96 题上转对 15 题、转错 14 题。
+
+**[2027-01-01 · 07、04、02 独立研究讨论材料](DISCUSSION_20270101_07_04_02.md)**　[07 九种选师结果](projects/07/experiments/G1-dev-routing-v1.md) · [04 跨身份传递](projects/04/experiments/P473-state-reuse-v1.md) · [02 恢复代价与更新方向](projects/02/experiments/E104-E301-tradeoffs-v1.md)。新增六张复算表，保留原实验、反例和开放问题。
