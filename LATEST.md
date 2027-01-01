@@ -2,6 +2,8 @@
 
 [总览](README.md) · [历史记录，至 2026-12-28](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
+[01 · 16 题与 96 题对比](projects/01/experiments/V331A-vs-V321-v1.md) · [新结果](projects/01/experiments/V331A-D96-v1.md)　完整、共享、八步微调答对 83、70、71 题。微调转对 15 题，转错 14 题。
+
 [01 · 双向救回与交互](projects/01/experiments/V306-V311-selection-v1.md) · [同前缀训练与得分](projects/01/experiments/V321-objectives-v1.md)　1024 题部署交互 +0.49 个百分点，区间跨零。训练 KL 更低的 O 只对 11/16，H 对 13/16。
 
 [01 · V321 训练监督与分歧题](projects/01/experiments/V321-supervision-v1.md) · [八步实验](projects/01/experiments/V321-eight-steps-v1.md)　E、H 均 13/16，四道完整独对题恢复 2、3 题。

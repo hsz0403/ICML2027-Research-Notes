@@ -1,0 +1,9 @@
+analysis_id,run_id,H8_eos,S0_eos,gain,loss,same_strict,n
+V331A-Run.compare-D16.v1,V321-Run,0,0,0,0,3,3
+V331A-Run.compare-D16.v1,V321-Run,0,1,0,0,0,0
+V331A-Run.compare-D16.v1,V321-Run,1,0,4,0,0,4
+V331A-Run.compare-D16.v1,V321-Run,1,1,0,0,9,9
+V331A-Run.compare-D16.v1,V331A-Run,0,0,0,0,8,8
+V331A-Run.compare-D16.v1,V331A-Run,0,1,0,12,2,14
+V331A-Run.compare-D16.v1,V331A-Run,1,0,15,0,2,17
+V331A-Run.compare-D16.v1,V331A-Run,1,1,0,2,55,57

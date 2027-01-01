@@ -1,0 +1,4 @@
+analysis_id,run_id,arm,gain,loss,gain_rows0,loss_rows0
+V331A-Run.compare-D16.v1,V321-Run,E,4,0,1 11 14 15,none
+V331A-Run.compare-D16.v1,V321-Run,O,2,0,13 15,none
+V331A-Run.compare-D16.v1,V321-Run,H,4,0,1 13 14 15,none

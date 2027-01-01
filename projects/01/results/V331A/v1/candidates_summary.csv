@@ -1,0 +1,4 @@
+experiment_id,run_id,version,dataset,sample_seed,draw_seed,bootstrap_seed,arm,first_command,first_candidate,first_correct,first_correct_post,ambiguous
+V331A,V331A-Run,v1,DeepMath-D96,3291001,3291002,3291003,F0,87,87,87,84,0
+V331A,V331A-Run,v1,DeepMath-D96,3291001,3291002,3291003,S0,74,74,72,70,0
+V331A,V331A-Run,v1,DeepMath-D96,3291001,3291002,3291003,H8,80,79,78,73,0
