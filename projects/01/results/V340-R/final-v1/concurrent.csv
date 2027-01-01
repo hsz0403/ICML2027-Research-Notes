@@ -1,0 +1,5 @@
+time_utc,run_id,stage,sampled,update_count_this_run,last_training_step,worker_elapsed_s,technical_status
+2027-01-01T18:52:44.915048+00:00,V340-E-r2,student,6,5,13,1450,in_progress
+2027-01-01T18:52:44.915048+00:00,V340-O,teacher,5,5,13,1237,in_progress
+2027-01-01T18:52:44.915048+00:00,V353-P1-F,Full,6,0,NA,1432,in_progress
+2027-01-01T18:52:44.915048+00:00,V353-P1-S,Shared,5,0,NA,1411,in_progress
