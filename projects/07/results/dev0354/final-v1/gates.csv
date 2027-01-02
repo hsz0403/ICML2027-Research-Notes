@@ -1,0 +1,7 @@
+contrast,task,net,pp,worst_task_pp,largest_task_forgetting_increase_pp,charge_delta_s
+dynamic-fixed,macro,-68,-8.854,-13.542,1.302,-52.844
+dynamic-history,macro,-119,-15.495,-25.781,5.208,28.277
+dynamic-iid,macro,13,1.693,-0.26,1.563,21.671
+dynamic-permutation,macro,17,2.214,-9.115,1.042,6.836
+dynamic-blind_pair,macro,30,3.906,0.781,0.521,-3.816
+dynamic-mix,macro,-74,-9.635,-14.062,0.781,-4.1

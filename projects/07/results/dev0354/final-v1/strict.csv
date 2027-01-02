@@ -1,0 +1,4 @@
+contrast,task,quantity,difference,pp,lo_pp,hi_pp,positive,negative,27111,27112,27113
+dynamic-blind_pair,stack,passed,25,6.51,-1.562,15.625,37,12,-2,18,9
+dynamic-blind_pair,buckets,passed,6,1.562,-27.344,27.083,83,77,9,-38,35
+dynamic-blind_pair,macro,passed,31,4.036,-7.816,16.406,120,89,7,-20,44

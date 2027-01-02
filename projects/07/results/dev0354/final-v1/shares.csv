@@ -1,0 +1,8 @@
+method,teacher_1_pct,teacher_2_pct,teacher_3_pct,teacher_4_pct
+fixed,0.0,0.0,100.0,0.0
+history,0.0,0.0,0.0,100.0
+iid,20.83,26.67,26.46,26.04
+permutation,25.0,25.0,25.0,25.0
+dynamic,11.25,23.54,30.0,35.21
+blind_pair,22.5,27.08,26.04,24.38
+mix,25.0,25.0,25.0,25.0
