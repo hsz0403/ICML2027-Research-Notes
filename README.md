@@ -67,3 +67,6 @@
 
 
 [01 · V340 与 V353-P1 · 0360 逐题补档](projects/01/experiments/V340-V353-evidence-v1.md)　672 条匿名开发评估、72 步训练、RL 先导及费用更正。
+
+
+[01 · V353-P1 的 128 条回答与 512 个截点](projects/01/experiments/V353-P1-responses-v1.md)　已对齐原题组、计分和长度，未新增采样，原失败保留。
