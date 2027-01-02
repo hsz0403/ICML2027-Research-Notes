@@ -1,10 +1,10 @@
 # 最新研究摘要
 
-[总览](README.md) · [历史记录，至 2026-12-28](ARCHIVE_20261228.md) · [数据表](TABLES.md)
+[总览](README.md) · [历史记录](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-**[01 逐题、RL 和勘误](projects/01/experiments/V340-V353-evidence-v1.md)** · [07 开发终评](projects/07/experiments/dev0354-final-v1.md)
+**[01 新先导](projects/01/experiments/V361-P1-receipt-v1.md)** · [01 逐题勘误](projects/01/experiments/V340-V353-evidence-v1.md) · [07 开发终评](projects/07/experiments/dev0354-final-v1.md)
 
-[01 · 16 题与 96 题对比](projects/01/experiments/V331A-vs-V321-v1.md) · [新结果](projects/01/experiments/V331A-D96-v1.md)　完整、共享、八步微调答对 83、70、71 题。微调转对 15，转错 14。
+[01 · 16 与 96 题](projects/01/experiments/V331A-vs-V321-v1.md) · [新结果](projects/01/experiments/V331A-D96-v1.md)　完整、共享、八步微调答对 83、70、71 题。微调转对 15，转错 14。
 
 [01 · 双向救回与交互](projects/01/experiments/V306-V311-selection-v1.md) · [同前缀训练与得分](projects/01/experiments/V321-objectives-v1.md)　1024 题部署交互 +0.49 个百分点，区间跨零。训练 KL 更低的 O 只对 11/16，H 对 13/16。
 

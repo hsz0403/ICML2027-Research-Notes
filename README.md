@@ -70,3 +70,6 @@
 
 
 [01 · V353-P1 的 128 条回答与 512 个截点](projects/01/experiments/V353-P1-responses-v1.md)　已对齐原题组、计分和长度，未新增采样，原失败保留。
+
+
+[01 · V361-P1 结项、128 条回答与三次试更新](projects/01/V361-P1-receipt-v1.md)　Full 与 Shared 分别有 5 和 6 个混合奖励组，三路恢复通过。所列成绩来自更新前。
