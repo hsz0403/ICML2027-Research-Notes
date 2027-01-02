@@ -2,7 +2,7 @@
 
 [总览](README.md) · [历史记录，至 2026-12-28](ARCHIVE_20261228.md) · [数据表](TABLES.md)
 
-**[01 换流少对 6 题](projects/01/experiments/V340-R96-report-v4.md)** · [OPD 与 RL](UPDATE_20270101_PM_V340_V353.md) · [07 终评](projects/07/experiments/dev0354-final-v1.md)
+**[01 逐题、RL 和勘误](projects/01/experiments/V340-V353-evidence-v1.md)** · [07 开发终评](projects/07/experiments/dev0354-final-v1.md)
 
 [01 · 16 题与 96 题对比](projects/01/experiments/V331A-vs-V321-v1.md) · [新结果](projects/01/experiments/V331A-D96-v1.md)　完整、共享、八步微调答对 83、70、71 题。微调转对 15，转错 14。
 

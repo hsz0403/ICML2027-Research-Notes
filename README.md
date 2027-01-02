@@ -64,3 +64,6 @@
 
 
 [V340-R96 · 340103 换流评估结项](projects/01/experiments/V340-R96-report-v4.md)　同一 D96 面板换随机流，H8 从净增 1 题变为净减 6 题。
+
+
+[01 · V340 与 V353-P1 · 0360 逐题补档](projects/01/experiments/V340-V353-evidence-v1.md)　672 条匿名开发评估、72 步训练、RL 先导及费用更正。

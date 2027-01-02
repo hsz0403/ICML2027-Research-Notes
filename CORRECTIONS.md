@@ -39,3 +39,8 @@ def64ff 的 V305 运行补档误把后一个程序的统一配置当作旧面板
 ## 2027-01-01 · V331A-Run v1 和 V331A-Run.compare-D16.v1
 
 [冻结评估](projects/01/experiments/V331A-D96-v1.md)的两项 CPU 预检分别修正过期的尾部比对和空值表示，退出后修正了摘要读取的文件对象类型。未重复推理，判分和门槛不变。[事后复算](projects/01/experiments/V331A-vs-V321-v1.md)首次导出重复加了文件扩展名，规范命名的五张表与原件逐字节相同。本页只记录技术修正，没有更改旧分数。
+
+
+## 01 · V340 与 V353-P1 · 0360 逐题补档
+
+[前版账目](projects/01/results/V340-R96/report-v4/ledger.csv) 中尚未解释的 30 秒已查明，见[分项更正](projects/01/results/V340/evidence-v1/ledger-reconciliation.csv)。早期可见性检查失败单列 30 秒上界，和 V340-E 已结算的校准失败、V340-R96 的预留释放分开。原总账不变。补齐旧报告中缺少的执行程序摘要和检查点验签记录，保留没有 Git 提交号的事实。
