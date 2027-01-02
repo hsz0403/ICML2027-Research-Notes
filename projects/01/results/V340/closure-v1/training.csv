@@ -1,0 +1,4 @@
+run_id,parent_run,parent_arm,objective,data_seed,draw_seed,train_questions,steps_added,first_step,last_step,batch_size,train_limit,valid_tokens,trajectory_source,checkpoint_steps,checkpoint_sha256,code_commit
+V340-E-r2,V321-Run,E8,student_soft,340001,340002,96,24,9,32,4,4096,348206,V340-E-r2,16|32,missing,missing
+V340-O,V321-Run,O8,teacher_soft,340001,340002,96,24,9,32,4,4096,325238,V340-O,16|32,missing,missing
+V340-H,V321-Run,H8,teacher_hard,340001,340002,96,24,9,32,4,4096,325238,V340-O,16|32,missing,missing

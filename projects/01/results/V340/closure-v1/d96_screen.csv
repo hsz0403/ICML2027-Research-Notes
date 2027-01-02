@@ -1,0 +1,2 @@
+run_id,n,a,b,both,neither,gain,loss,net,pp,low,high,p,recovery,protected_total,kept,retention,net_ge_7,net_ge_11,net_ge_13
+V340-E96,96,72,70,59,13,13,11,2,2.0833333333333335,-7.291666666666667,12.5,0.8388197422027588,0.15384615384615385,65,56,0.8615384615384616,0,0,0
