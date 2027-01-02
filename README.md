@@ -61,3 +61,6 @@
 
 
 [07 · 0354-dev 开发终评](projects/07/experiments/dev0354-final-v1.md) 已完成。历史单师 37.37%，动态 21.88%，开发筛查未通过。
+
+
+[V340-R96 · 340103 换流评估结项](projects/01/experiments/V340-R96-report-v4.md)　同一 D96 面板换随机流，H8 从净增 1 题变为净减 6 题。
